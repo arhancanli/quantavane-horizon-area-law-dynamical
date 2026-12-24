@@ -1,19 +1,19 @@
 cff-version: 1.2.0
 message: "If you use this result or the programs, please cite it as below."
-title: "The areas of the black hole and cosmological horizons of rotating and time-dependent spacetimes with matter"
+title: "The areas of black hole and cosmological horizons with matter: rotating and time-dependent regions, and final areas of growing horizons"
 authors:
   - family-names: Canli
     given-names: Arhan
     affiliation: Quantavane
     email: arhan@quantavane.com
 date-released: 2026-12-24
-version: "1.0"
+version: "2.0"
 license: CC-BY-4.0
 repository-code: "https://github.com/arhancanli/quantavane-horizon-area-law-dynamical"
 preferred-citation:
   type: article
   status: preprint
-  title: "The areas of the black hole and cosmological horizons of rotating and time-dependent spacetimes with matter"
+  title: "The areas of black hole and cosmological horizons with matter: rotating and time-dependent regions, and final areas of growing horizons"
   authors:
     - family-names: Canli
       given-names: Arhan
