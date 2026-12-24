@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        program: [exact_checks.py, time_dependent.py, kds_slice.py]
+        program: [exact_checks.py, time_dependent.py, kds_slice.py, growing_horizons.py]
     defaults:
       run:
         shell: bash -eo pipefail {0}
